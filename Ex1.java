@@ -1,5 +1,3 @@
-package lab11;
-
 public class Ex1 {
     static class MathTask implements Runnable {
         private final long iterations;

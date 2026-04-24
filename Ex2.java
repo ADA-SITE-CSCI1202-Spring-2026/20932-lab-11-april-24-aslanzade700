@@ -1,5 +1,3 @@
-package lab11;
-
 public class Ex2 {
     static class SharedResource {
 
